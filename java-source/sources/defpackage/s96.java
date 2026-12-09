@@ -1,0 +1,19 @@
+package defpackage;
+
+/* compiled from: r8-map-id-0dc27fee50b6c8e89c4f1a6296fd4f60fdcf4dbab7e199c98ac382540e50f958 */
+/* loaded from: /sdcard/MIUI/ShareMe/classes2.dex */
+public final class s96 implements ec3 {
+    public static final s96 a = new s96();
+    public static final c71 b = new c71("logEventKey", ge.k(x06.e(t06.class, new xz5(1))));
+    public static final c71 c = new c71("eventCount", ge.k(x06.e(t06.class, new xz5(2))));
+    public static final c71 d = new c71("inferenceDurationStats", ge.k(x06.e(t06.class, new xz5(3))));
+
+    @Override // defpackage.z31
+    public final void a(Object obj, Object obj2) {
+        k56 k56Var = (k56) obj;
+        fc3 fc3Var = (fc3) obj2;
+        fc3Var.a(b, k56Var.a);
+        fc3Var.a(c, k56Var.b);
+        fc3Var.a(d, k56Var.c);
+    }
+}

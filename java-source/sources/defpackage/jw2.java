@@ -1,0 +1,15 @@
+package defpackage;
+
+/* compiled from: r8-map-id-0dc27fee50b6c8e89c4f1a6296fd4f60fdcf4dbab7e199c98ac382540e50f958 */
+/* loaded from: /sdcard/MIUI/ShareMe/classes2.dex */
+public final class jw2 extends pe0 {
+    public /* synthetic */ Object r;
+    public int s;
+
+    @Override // defpackage.ax
+    public final Object t(Object obj) {
+        this.r = obj;
+        this.s |= Integer.MIN_VALUE;
+        return i47.g(false, null, 0.0f, 0.0f, this);
+    }
+}

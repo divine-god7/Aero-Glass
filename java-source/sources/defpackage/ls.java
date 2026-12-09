@@ -1,0 +1,19 @@
+package defpackage;
+
+/* compiled from: r8-map-id-0dc27fee50b6c8e89c4f1a6296fd4f60fdcf4dbab7e199c98ac382540e50f958 */
+/* loaded from: /sdcard/MIUI/ShareMe/classes2.dex */
+public final class ls implements ec3 {
+    public static final ls a = new ls();
+    public static final c71 b = c71.c("performance");
+    public static final c71 c = c71.c("crashlytics");
+    public static final c71 d = c71.c("sessionSamplingRate");
+
+    @Override // defpackage.z31
+    public final void a(Object obj, Object obj2) {
+        xn0 xn0Var = (xn0) obj;
+        fc3 fc3Var = (fc3) obj2;
+        fc3Var.a(b, xn0Var.a);
+        fc3Var.a(c, xn0Var.b);
+        fc3Var.f(d, xn0Var.c);
+    }
+}
