@@ -262,7 +262,7 @@ public final class HomeActivity extends Activity {
         }
     }
 
-    private final class LauncherAdapter extends BaseAdapter {
+    private final class LauncherAdapter extends BaseAdapter implements android.widget.Filterable {
         private final List<LauncherEntry> allItems = new ArrayList<>();
         private final List<LauncherEntry> visibleItems = new ArrayList<>();
         private Runnable onDataChanged;
