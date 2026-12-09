@@ -5,10 +5,13 @@ It uses Android's native views and has no runtime dependencies.
 
 ## Compatibility
 
-- Minimum Android version: Android 10 (API 29), including the Oppo A15s.
-- Target Android version: Android 15 (API 35), including the itel P55 5G.
-- The interface uses density-independent spacing and a virtualized native app
-  list to work well on 720p phone displays without loading a UI framework.
+- The Oppo A15s ships with Android 10 (API 29); the itel P55 5G ships with
+  Android 13 (API 33). Both are supported by this Android 10+ launcher.
+- Target Android version: Android 15 (API 35). This does not raise the
+  Android 10 minimum.
+- For older, lower-powered phones, the interface uses native views,
+  density-independent spacing, and a virtualized app list, with no runtime
+  dependencies, blur effects, or background services.
 
 ## Build
 
